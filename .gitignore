@@ -29,9 +29,9 @@ profile_default/
 # ===============================
 # Model Artifacts (IMPORTANT)
 # ===============================
-model.pkl
-scaler.pkl
-features.pkl
+# model.pkl
+# scaler.pkl
+# features.pkl
 
 # ===============================
 # Logs & Temp Files
